@@ -11,6 +11,7 @@ import 'package:weather_app/features/weather/domain/usecases/get_weather_by_city
 import 'package:weather_app/features/weather/domain/usecases/get_weather_by_coords.dart';
 
 part 'weather_event.dart';
+
 part 'weather_state.dart';
 
 class WeatherBloc extends Bloc<WeatherEvent, WeatherState> {
